@@ -568,7 +568,7 @@
       '',
       (data.get('notes') || '')
     ].join('\n');
-    var url = 'https://github.com/vinnyoliveira/epg-br/issues/new?title=' +
+    var url = 'https://github.com/eletrovision373iptv/4eletrocine-epg/issues/new?title=' +
       encodeURIComponent('Canal: ' + (data.get('name') || '')) +
       '&body=' + encodeURIComponent(body);
     window.open(url, '_blank', 'noopener');
