@@ -1,0 +1,229 @@
+{
+  "generated_at": "2026-12-17T04:57:20+00:00",
+  "channels": 765,
+  "channels_main": 275,
+  "programmes": 63418,
+  "quality": {
+    "programmes": 63418,
+    "with_genre": 63418,
+    "with_rating": 37962,
+    "with_synopsis": 62997,
+    "placeholders": 24,
+    "estimated": 16717
+  },
+  "coverage_24h": {
+    "channels": 765,
+    "full_95": 616,
+    "half_50": 713
+  },
+  "coverage_72h": {
+    "channels": 765,
+    "full_95": 432,
+    "half_50": 675
+  },
+  "missing_logos": 23,
+  "sources_ok": 15,
+  "sources_total": 20,
+  "low_coverage_72h_sample": [
+    {
+      "id": "WorldPokerTour.br",
+      "hours": 0.8
+    },
+    {
+      "id": "Ufc.br",
+      "hours": 3.1
+    },
+    {
+      "id": "OggyEAsBaratasTontas.br",
+      "hours": 6.1
+    },
+    {
+      "id": "Canal2.br",
+      "hours": 8.6
+    },
+    {
+      "id": "CanalDeVendasNet.br",
+      "hours": 8.6
+    },
+    {
+      "id": "CanalLegislativo.br",
+      "hours": 8.6
+    },
+    {
+      "id": "OsPadrinhosMagicos.br",
+      "hours": 10.5
+    },
+    {
+      "id": "MtvReality.br",
+      "hours": 11.3
+    },
+    {
+      "id": "BabySharkTv.br",
+      "hours": 12.2
+    },
+    {
+      "id": "PlutoAnime.br",
+      "hours": 12.3
+    },
+    {
+      "id": "PlutoJunior.br",
+      "hours": 12.3
+    },
+    {
+      "id": "PlutoRetro.br",
+      "hours": 12.3
+    },
+    {
+      "id": "PlutoCineFamilia.br",
+      "hours": 12.4
+    },
+    {
+      "id": "PlutoCineDrama.br",
+      "hours": 12.5
+    },
+    {
+      "id": "PlutoNovelas.br",
+      "hours": 12.5
+    },
+    {
+      "id": "NickJrClub.br",
+      "hours": 12.6
+    },
+    {
+      "id": "PlutoTvAnimais.br",
+      "hours": 12.6
+    },
+    {
+      "id": "PlutoKidsClub.br",
+      "hours": 12.7
+    },
+    {
+      "id": "MtvClassic.br",
+      "hours": 12.8
+    },
+    {
+      "id": "SuperOnze.br",
+      "hours": 12.8
+    },
+    {
+      "id": "PlutoKids.br",
+      "hours": 12.9
+    },
+    {
+      "id": "MtvPlutoTv.br",
+      "hours": 13.0
+    },
+    {
+      "id": "PlutoDesenhosClassicos.br",
+      "hours": 13.0
+    },
+    {
+      "id": "BetPluto.br",
+      "hours": 13.1
+    },
+    {
+      "id": "PlutoSeriesComedia.br",
+      "hours": 13.2
+    },
+    {
+      "id": "PlutoViagens.br",
+      "hours": 13.3
+    },
+    {
+      "id": "PlutoCineComediaRomantica.br",
+      "hours": 13.4
+    },
+    {
+      "id": "PlutoFilmesAcao.br",
+      "hours": 13.5
+    },
+    {
+      "id": "PlutoCineClassicos.br",
+      "hours": 13.6
+    },
+    {
+      "id": "PlutoCineRomance.br",
+      "hours": 13.7
+    },
+    {
+      "id": "PlutoNatureza.br",
+      "hours": 14.6
+    },
+    {
+      "id": "PlutoCineSucessos.br",
+      "hours": 14.9
+    },
+    {
+      "id": "PlutoFiccaoCientifica.br",
+      "hours": 15.1
+    },
+    {
+      "id": "PlutoInvestigacao.br",
+      "hours": 15.1
+    },
+    {
+      "id": "Moviesphere.br",
+      "hours": 15.4
+    },
+    {
+      "id": "RedBullTv.br",
+      "hours": 15.8
+    },
+    {
+      "id": "AFeiticeira.br",
+      "hours": 17.2
+    },
+    {
+      "id": "Popeye.br",
+      "hours": 18.0
+    },
+    {
+      "id": "Premiere6.br",
+      "hours": 19.5
+    },
+    {
+      "id": "DoraAAventureira.br",
+      "hours": 20.0
+    },
+    {
+      "id": "GloboTvGazetaSul.br",
+      "hours": 21.1
+    },
+    {
+      "id": "TVSudoeste.br",
+      "hours": 21.1
+    },
+    {
+      "id": "Zoomoo.br",
+      "hours": 21.1
+    },
+    {
+      "id": "TVBrasil2.br",
+      "hours": 21.3
+    },
+    {
+      "id": "Climatempo.br",
+      "hours": 21.5
+    },
+    {
+      "id": "FilmelierTv.br",
+      "hours": 22.5
+    },
+    {
+      "id": "NhkWorldPremium.br",
+      "hours": 22.9
+    },
+    {
+      "id": "TvKorea.br",
+      "hours": 22.9
+    },
+    {
+      "id": "GloboPortugal.br",
+      "hours": 23.7
+    },
+    {
+      "id": "GloboRedeAmazonasArquemes.br",
+      "hours": 23.7
+    }
+  ]
+}
