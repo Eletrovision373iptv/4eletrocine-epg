@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://Eletrovision373iptv.github.io/epg-br/sitemap.xml
+Sitemap: https://eletrovision373iptv.github.io/4eletrocine-epg/sitemap.xml
